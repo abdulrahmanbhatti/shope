@@ -2,7 +2,7 @@
 $host = 'localhost';
 $db = 'eshop';
 $user = 'root';
-$pass = 'mysql@ab#d$u%l135';   // leave empty
+$pass = ;   // leave empty
 
 try {
     $pdo = new PDO("mysql:host=$host;dbname=$db", $user, $pass);
